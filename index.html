@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioCare - Heart Specialists</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="topbar">
+        <span><i class="fa-solid fa-phone"></i> 24/7 Emergency: +1 (800) CARDIO</span>
+        <span><i class="fa-regular fa-clock"></i> Mon–Sat: 8AM – 8PM | Emergency: 24/7</span>
+    </div>
+
+    <nav>
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <div>CardioCare <small>Heart Specialists</small></div>
+        </a>
+
+        <input type="checkbox" id="menu">
+        <label for="menu" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#departments">Departments</a></li>
+            <li><a href="#appointment">Appointments</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#appointment" class="btn">Book Appointment</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="badge">
+            <i class="fa-solid fa-certificate"></i> Board Certified Cardiologist
+            <span>Advanced Diagnostics</span>
+        </div>
+
+        <h1>Expert Heart Care<br>For A <span>Healthier Life</span></h1>
+
+        <p>
+            Providing advanced cardiology services, heart health consultations,
+            preventive care, diagnostics, and personalized treatment plans
+            for patients of all ages.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#appointment" class="btn">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#services" class="outline-btn">Explore Services</a>
+        </div>
+
+        <div class="stats">
+            <div><h2>20+</h2><p>Years Experience</p></div>
+            <div><h2>10K+</h2><p>Patients Treated</p></div>
+            <div><h2>98%</h2><p>Satisfaction Rate</p></div>
+        </div>
+    </div>
+
+    <div class="emergency">
+        <i class="fa-solid fa-heart-pulse"></i>
+        <div>
+            <h4>Need Immediate Cardiac Care?</h4>
+            <p>Call Emergency Support</p>
+        </div>
+        <a href="tel:1800227346">Call Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+</section>
+
+<!-- APPOINTMENT -->
+
+<section class="appointment section" id="appointment">
+    <div class="section-heading">
+        <span>BOOK A VISIT</span>
+        <h2>Schedule Your Appointment</h2>
+        <p>Quick, simple online booking. Our team will confirm within 2 hours during working hours.</p>
+    </div>
+
+    <form class="appointment-form">
+        <div>
+            <label>Patient Name *</label>
+            <input type="text" placeholder="Your full name" required>
+        </div>
+
+        <div>
+            <label>Email Address *</label>
+            <input type="email" placeholder="your@email.com" required>
+        </div>
+
+        <div>
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="+1 (555) 000-0000" required>
+        </div>
+
+        <div>
+            <label>Preferred Date *</label>
+            <input type="date" required>
+        </div>
+
+        <div>
+            <label>Department</label>
+            <select>
+                <option>Select Department</option>
+                <option>General Cardiology</option>
+                <option>Cardiac Imaging</option>
+                <option>Cardiac Rehabilitation</option>
+                <option>Emergency Cardiology</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Message</label>
+            <input type="text" placeholder="Briefly describe your concern">
+        </div>
+
+        <button class="btn">Schedule Appointment <i class="fa-solid fa-arrow-right"></i></button>
+    </form>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+    <div class="doctor-image">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700" alt="Doctor">
+        <div class="doctor-label">
+            <h3>Dr. Jonathan Carter</h3>
+            <p>Senior Cardiologist, FACC</p>
+            <span><i class="fa-solid fa-certificate"></i> Board Certified</span>
+        </div>
+    </div>
+
+    <div class="about-content">
+        <span class="tag">MEET THE DOCTOR</span>
+        <h2>Dedicated to Your Heart Health with 20+ Years of Expertise</h2>
+
+        <p>
+            Dr. Jonathan Carter is a board-certified cardiologist with over
+            two decades of experience in diagnosing and treating complex
+            cardiovascular conditions. He specializes in interventional
+            cardiology, preventive care, and cardiac rehabilitation.
+        </p>
+
+        <div class="about-stats">
+            <div><h3>20+</h3><p>Years Experience</p></div>
+            <div><h3>10K+</h3><p>Patients Treated</p></div>
+            <div><h3>15+</h3><p>Certifications</p></div>
+            <div><h3>50+</h3><p>Research Papers</p></div>
+        </div>
+
+        <ul class="qualifications">
+            <li><i class="fa-solid fa-check-circle"></i> MD, Harvard Medical School, Class of 2001</li>
+            <li><i class="fa-solid fa-check-circle"></i> Fellowship in Interventional Cardiology, Mayo Clinic</li>
+            <li><i class="fa-solid fa-check-circle"></i> Fellow of the American College of Cardiology (FACC)</li>
+            <li><i class="fa-solid fa-check-circle"></i> American Heart Association Certified Specialist</li>
+        </ul>
+
+        <a href="#appointment" class="btn">Book a Consultation</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services section" id="services">
+    <div class="section-heading">
+        <span>OUR SERVICES</span>
+        <h2>Comprehensive Cardiac Care Services</h2>
+        <p>From diagnostics to rehabilitation, we offer a full spectrum of cardiology services tailored to your heart health needs.</p>
+    </div>
+
+    <div class="grid services-grid">
+        <div class="card">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h3>Heart Health Consultation</h3>
+            <p>Comprehensive cardiac assessments, risk evaluations, and personalized preventive care plans to keep your heart healthy.</p>
+            <a href="#appointment">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-heart-circle-bolt"></i>
+            <h3>ECG & Diagnostics</h3>
+            <p>Advanced electrocardiography, echocardiography, stress testing, and Holter monitoring for accurate assessment.</p>
+            <a href="#appointment">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-droplet"></i>
+            <h3>Hypertension Management</h3>
+            <p>Personalized blood pressure control programs combining medication management, lifestyle coaching, and monitoring.</p>
+            <a href="#appointment">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>Cardiac Rehabilitation</h3>
+            <p>Structured recovery programs for heart attack survivors and surgery patients to restore strength.</p>
+            <a href="#appointment">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-shield-heart"></i>
+            <h3>Preventive Cardiology</h3>
+            <p>Proactive cardiovascular risk reduction through lifestyle modification, nutritional guidance, and preventive therapies.</p>
+            <a href="#appointment">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-truck-medical"></i>
+            <h3>Emergency Cardiac Support</h3>
+            <p>24/7 rapid response care for acute heart conditions including chest pain, arrhythmias, and cardiac emergencies.</p>
+            <a href="tel:1800227346">Call Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why section">
+    <div class="why-content">
+        <span class="tag">WHY CHOOSE US</span>
+        <h2>The CardioCare Difference</h2>
+        <p>Excellence in cardiac care with a patient-first approach backed by cutting-edge technology.</p>
+
+        <div class="features">
+            <div>
+                <i class="fa-solid fa-user-doctor"></i>
+                <h3>Expert Medical Team</h3>
+                <p>Board-certified cardiologists with decades of combined clinical experience.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-microscope"></i>
+                <h3>Advanced Technology</h3>
+                <p>State-of-the-art diagnostic equipment for precise, accurate assessments.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-heart"></i>
+                <h3>Patient-Centered Care</h3>
+                <p>Personalized treatment plans built around your unique health profile.</p>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-hospital"></i>
+                <h3>Modern Facilities</h3>
+                <p>Comfortable, fully-equipped clinic designed for the best patient experience.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="why-image">
+        <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=800" alt="Medical team">
+        <div class="experience-box">
+            <h2>20+</h2>
+            <p>Years of Experience</p>
+        </div>
+    </div>
+
+    <div class="why-stats">
+        <div><h2>20+</h2><p>Years of Experience</p></div>
+        <div><h2>10K+</h2><p>Patients Treated</p></div>
+        <div><h2>98%</h2><p>Patient Satisfaction</p></div>
+        <div><h2>24/7</h2><p>Emergency Care</p></div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="process section">
+    <div class="section-heading">
+        <span>OUR PROCESS</span>
+        <h2>Your Journey to Better Heart Health</h2>
+        <p>A clear, structured approach to cardiac care from first visit to ongoing wellness.</p>
+    </div>
+
+    <div class="process-grid">
+        <div class="process-card">
+            <span>01</span>
+            <i class="fa-solid fa-user-doctor"></i>
+            <h3>Consultation</h3>
+            <p>Thorough evaluation of your symptoms, medical history, and risk factors.</p>
+        </div>
+
+        <div class="process-card">
+            <span>02</span>
+            <i class="fa-solid fa-microscope"></i>
+            <h3>Diagnosis</h3>
+            <p>Advanced diagnostic tests to accurately identify your heart condition.</p>
+        </div>
+
+        <div class="process-card">
+            <span>03</span>
+            <i class="fa-solid fa-file-medical"></i>
+            <h3>Treatment Plan</h3>
+            <p>Personalized treatment strategy combining evidence-based therapies.</p>
+        </div>
+
+        <div class="process-card">
+            <span>04</span>
+            <i class="fa-solid fa-heart-circle-check"></i>
+            <h3>Ongoing Care</h3>
+            <p>Continuous monitoring and follow-up to ensure lasting heart health.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DEPARTMENTS -->
+
+<section class="departments section" id="departments">
+    <div class="section-heading">
+        <span>OUR DEPARTMENTS</span>
+        <h2>Specialized Medical Departments</h2>
+        <p>Each department staffed with sub-specialists and equipped with the latest cardiac care technology.</p>
+    </div>
+
+    <div class="grid department-grid">
+        <div class="department-card">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <h3>General Cardiology</h3>
+            <p>Comprehensive heart care covering diagnosis, management, and prevention of cardiovascular disease.</p>
+            <small>4 Specialists Available</small>
+        </div>
+
+        <div class="department-card">
+            <i class="fa-solid fa-stethoscope"></i>
+            <h3>Interventional Cardiology</h3>
+            <p>Catheter-based procedures including angioplasty, stenting, and valve interventions.</p>
+            <small>3 Interventional Cardiologists</small>
+        </div>
+
+        <div class="department-card">
+            <i class="fa-solid fa-x-ray"></i>
+            <h3>Cardiac Imaging</h3>
+            <p>Advanced echocardiography, cardiac CT, MRI, and nuclear imaging diagnostics.</p>
+            <small>2 Imaging Specialists</small>
+        </div>
+
+        <div class="department-card">
+            <i class="fa-solid fa-person-walking"></i>
+            <h3>Cardiac Rehabilitation</h3>
+            <p>Post-cardiac event recovery with supervised exercise and educational programs.</p>
+            <small>Dedicated Rehab Center</small>
+        </div>
+
+        <div class="department-card">
+            <i class="fa-solid fa-wave-square"></i>
+            <h3>Electrophysiology</h3>
+            <p>Specialized arrhythmia diagnosis and management including ablation and pacemakers.</p>
+            <small>2 EP Specialists</small>
+        </div>
+
+        <div class="department-card">
+            <i class="fa-solid fa-truck-medical"></i>
+            <h3>Emergency Cardiology</h3>
+            <p>Rapid response cardiac emergency unit available 24 hours a day, 7 days a week.</p>
+            <small>24/7 Availability</small>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials section">
+    <div class="section-heading">
+        <span>TESTIMONIALS</span>
+        <h2>What Our Patients Say</h2>
+        <p>Thousands of patients trust CardioCare with their heart health. Here are their stories.</p>
+    </div>
+
+    <div class="grid testimonial-grid">
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"Dr. Carter literally saved my life. After experiencing chest pains, he immediately ran diagnostics and caught a 90% blockage. The entire team's professionalism and care was extraordinary."</p>
+            <div class="reviewer"><span>MJ</span><div><h4>Michael Johnson</h4><small>Cardiac Patient, 2023</small></div></div>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"I've been managing hypertension for 5 years and the team here has completely transformed my approach. My blood pressure is now perfectly controlled."</p>
+            <div class="reviewer"><span>SE</span><div><h4>Sarah Edwards</h4><small>Hypertension Patient, 2024</small></div></div>
+        </div>
+
+        <div class="review">
+            <div class="stars">★★★★★</div>
+            <p>"The cardiac rehabilitation program was exceptional. The team guided me through every step of my recovery after my bypass surgery."</p>
+            <div class="reviewer"><span>RB</span><div><h4>Robert Barnes</h4><small>Bypass Patient, 2023</small></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- BLOG -->
+
+<section class="blog section" id="blog">
+    <div class="section-heading">
+        <span>HEALTH BLOG</span>
+        <h2>Heart Health Insights</h2>
+        <p>Expert articles on cardiology, preventive care, healthy living, and the latest in heart health research.</p>
+    </div>
+
+    <div class="grid blog-grid">
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=700" alt="Heart health">
+            <div class="blog-info">
+                <span>Heart Health · May 15, 2026</span>
+                <h3>10 Early Warning Signs of Heart Disease You Shouldn't Ignore</h3>
+                <p>Learn the subtle symptoms that could indicate cardiovascular issues and when to seek medical attention.</p>
+                <a href="#contact">Read Article →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=700" alt="Healthy food">
+            <div class="blog-info">
+                <span>Preventive Care · April 28, 2026</span>
+                <h3>How to Lower Your Blood Pressure Naturally</h3>
+                <p>Evidence-based lifestyle changes that can significantly reduce blood pressure.</p>
+                <a href="#contact">Read Article →</a>
+            </div>
+        </article>
+
+        <article class="blog-card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Healthy diet">
+            <div class="blog-info">
+                <span>Healthy Living · April 10, 2026</span>
+                <h3>The Mediterranean Diet & Heart Health</h3>
+                <p>Exploring how healthy eating patterns can protect your heart.</p>
+                <a href="#contact">Read Article →</a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq section">
+    <div class="section-heading">
+        <span>FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about our services and booking process.</p>
+    </div>
+
+    <div class="faq-container">
+        <details>
+            <summary>How do I book an appointment?</summary>
+            <p>You can book online using the appointment form above, call our clinic directly at +1 (800) CARDIO, or email us.</p>
+        </details>
+
+        <details>
+            <summary>What heart conditions do you treat?</summary>
+            <p>We treat coronary artery disease, heart failure, arrhythmias, hypertension, valvular heart disease and more.</p>
+        </details>
+
+        <details>
+            <summary>Do you offer emergency consultations?</summary>
+            <p>Yes, our emergency cardiac care line is available 24 hours a day, 7 days a week.</p>
+        </details>
+
+        <details>
+            <summary>What insurance plans are accepted?</summary>
+            <p>We accept most major insurance plans. Contact our billing team to verify your specific coverage.</p>
+        </details>
+
+        <details>
+            <summary>How long does a first consultation take?</summary>
+            <p>An initial consultation typically takes 45-60 minutes.</p>
+        </details>
+
+        <details>
+            <summary>Do you offer telemedicine consultations?</summary>
+            <p>Yes, we offer secure video consultations for follow-up visits and initial assessments.</p>
+        </details>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+    <span>TAKE ACTION TODAY</span>
+    <h2>Take The First Step Toward<br>Better Heart Health</h2>
+    <p>Don't wait until symptoms become emergencies. Schedule your cardiac consultation today and invest in the health of your heart.</p>
+
+    <div>
+        <a href="#appointment" class="btn">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="outline-btn">Contact Clinic</a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact section" id="contact">
+    <div class="section-heading">
+        <span>CONTACT US</span>
+        <h2>Get In Touch</h2>
+        <p>We're here to answer your questions and help you on your heart health journey.</p>
+    </div>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>Emergency Contact</h3>
+            <h4>+1 (800) CARDIO</h4>
+            <p>Available 24 hours, 7 days a week</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>Clinic Location</h3>
+            <p>123 Medical Center Drive<br>Suite 400, New York, NY 10001</p>
+            <a href="https://maps.google.com">Get Directions →</a>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Working Hours</h3>
+            <p>Monday – Friday: 8AM – 8PM<br>Saturday: 9AM – 5PM<br>Sunday: Emergency Only</p>
+        </div>
+    </div>
+
+    <div class="emergency-banner">
+        <div>
+            <h2>Cardiac Emergency? Call Us Now</h2>
+            <p>Our emergency team responds 24 hours a day.</p>
+        </div>
+        <a href="tel:1800227346" class="btn">+1 (800) CARDIO</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-about">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <div>CardioCare <small>Heart Specialists</small></div>
+            </a>
+
+            <p>CardioCare is a premier cardiology clinic dedicated to delivering world-class heart care with compassion. Since 2003, we've been combining advanced technology with a patient-first philosophy.</p>
+
+            <div class="certifications">
+                <span>FACC Certified</span>
+                <span>HIPAA Compliant</span>
+                <span>AHA Member</span>
+            </div>
+
+            <h4>Follow Us</h4>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+
+        <div>
+            <h3>Medical Services</h3>
+            <a href="#services">Heart Consultation</a>
+            <a href="#services">ECG & Diagnostics</a>
+            <a href="#services">Hypertension Care</a>
+            <a href="#services">Cardiac Rehab</a>
+            <a href="#services">Preventive Care</a>
+            <a href="#services">Emergency Care</a>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="#about">About Doctor</a>
+            <a href="#departments">Departments</a>
+            <a href="#appointment">Book Appointment</a>
+            <a href="#blog">Health Blog</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#contact">FAQs</a>
+        </div>
+
+        <div>
+            <h3>Contact Info</h3>
+            <p><i class="fa-solid fa-location-dot"></i> 123 Medical Center Dr, New York</p>
+            <p><i class="fa-solid fa-phone"></i> +1 (800) CARDIO</p>
+            <p><i class="fa-solid fa-envelope"></i> info@cardiocare.com</p>
+
+            <h3>Working Hours</h3>
+            <p>Monday – Friday: 8AM – 8PM</p>
+            <p>Saturday: 9AM – 5PM</p>
+            <p>Sunday: Emergency Only</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 CardioCare. All Rights Reserved.</p>
+        <p>Privacy Policy &nbsp; | &nbsp; Terms of Service</p>
+    </div>
+</footer>
+
+<a href="#home" class="back-top"><i class="fa-solid fa-arrow-up"></i></a>
+
+</body>
+</html>
